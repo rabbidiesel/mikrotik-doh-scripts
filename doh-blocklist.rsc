@@ -1,4 +1,4 @@
-# DoH blocklist - auto-generated 2026-12-23 08:20 UTC
+# DoH blocklist - auto-generated 2026-12-24 08:18 UTC
 /ip firewall address-list
 add list=DoH-Servers address=1.0.0.1 timeout=1d
 add list=DoH-Servers address=1.0.0.2 timeout=1d
@@ -18,17 +18,13 @@ add list=DoH-Servers address=3.33.139.32 timeout=1d
 add list=DoH-Servers address=3.33.242.199 timeout=1d
 add list=DoH-Servers address=3.34.32.82 timeout=1d
 add list=DoH-Servers address=3.75.122.89 timeout=1d
-add list=DoH-Servers address=3.169.173.7 timeout=1d
-add list=DoH-Servers address=3.169.173.46 timeout=1d
-add list=DoH-Servers address=3.169.173.91 timeout=1d
-add list=DoH-Servers address=3.169.173.119 timeout=1d
-add list=DoH-Servers address=3.175.34.3 timeout=1d
-add list=DoH-Servers address=3.175.34.24 timeout=1d
-add list=DoH-Servers address=3.175.34.41 timeout=1d
-add list=DoH-Servers address=3.175.34.70 timeout=1d
+add list=DoH-Servers address=3.163.158.8 timeout=1d
+add list=DoH-Servers address=3.163.158.79 timeout=1d
+add list=DoH-Servers address=3.163.158.90 timeout=1d
+add list=DoH-Servers address=3.163.158.126 timeout=1d
 add list=DoH-Servers address=3.208.216.184 timeout=1d
-add list=DoH-Servers address=3.213.82.6 timeout=1d
 add list=DoH-Servers address=3.213.253.185 timeout=1d
+add list=DoH-Servers address=3.215.76.36 timeout=1d
 add list=DoH-Servers address=3.219.186.205 timeout=1d
 add list=DoH-Servers address=4.150.168.57 timeout=1d
 add list=DoH-Servers address=5.2.72.7 timeout=1d
@@ -167,15 +163,15 @@ add list=DoH-Servers address=17.253.86.133 timeout=1d
 add list=DoH-Servers address=17.253.86.161 timeout=1d
 add list=DoH-Servers address=17.253.86.163 timeout=1d
 add list=DoH-Servers address=17.253.86.165 timeout=1d
+add list=DoH-Servers address=18.65.238.7 timeout=1d
+add list=DoH-Servers address=18.65.238.50 timeout=1d
+add list=DoH-Servers address=18.65.238.83 timeout=1d
+add list=DoH-Servers address=18.65.238.114 timeout=1d
 add list=DoH-Servers address=18.136.178.243 timeout=1d
-add list=DoH-Servers address=18.161.6.8 timeout=1d
-add list=DoH-Servers address=18.161.6.76 timeout=1d
-add list=DoH-Servers address=18.161.6.84 timeout=1d
-add list=DoH-Servers address=18.161.6.109 timeout=1d
 add list=DoH-Servers address=18.200.70.220 timeout=1d
 add list=DoH-Servers address=18.202.82.211 timeout=1d
 add list=DoH-Servers address=18.204.235.85 timeout=1d
-add list=DoH-Servers address=18.213.128.6 timeout=1d
+add list=DoH-Servers address=18.214.60.201 timeout=1d
 add list=DoH-Servers address=18.232.199.178 timeout=1d
 add list=DoH-Servers address=18.252.156.1 timeout=1d
 add list=DoH-Servers address=18.254.96.167 timeout=1d
@@ -207,15 +203,16 @@ add list=DoH-Servers address=31.97.249.178 timeout=1d
 add list=DoH-Servers address=31.130.200.100 timeout=1d
 add list=DoH-Servers address=31.202.133.115 timeout=1d
 add list=DoH-Servers address=32.200.5.254 timeout=1d
-add list=DoH-Servers address=32.200.201.175 timeout=1d
 add list=DoH-Servers address=34.54.225.106 timeout=1d
 add list=DoH-Servers address=34.80.137.209 timeout=1d
 add list=DoH-Servers address=34.85.128.249 timeout=1d
 add list=DoH-Servers address=34.146.42.208 timeout=1d
 add list=DoH-Servers address=34.159.232.134 timeout=1d
 add list=DoH-Servers address=34.171.234.178 timeout=1d
+add list=DoH-Servers address=34.199.165.1 timeout=1d
+add list=DoH-Servers address=34.204.134.214 timeout=1d
+add list=DoH-Servers address=34.225.79.75 timeout=1d
 add list=DoH-Servers address=34.226.54.236 timeout=1d
-add list=DoH-Servers address=35.173.156.71 timeout=1d
 add list=DoH-Servers address=35.190.14.201 timeout=1d
 add list=DoH-Servers address=35.192.98.208 timeout=1d
 add list=DoH-Servers address=35.206.240.111 timeout=1d
@@ -260,14 +257,13 @@ add list=DoH-Servers address=43.129.183.116 timeout=1d
 add list=DoH-Servers address=43.130.30.237 timeout=1d
 add list=DoH-Servers address=43.130.30.240 timeout=1d
 add list=DoH-Servers address=43.154.154.162 timeout=1d
-add list=DoH-Servers address=43.156.246.103 timeout=1d
+add list=DoH-Servers address=43.156.0.78 timeout=1d
 add list=DoH-Servers address=43.164.136.110 timeout=1d
 add list=DoH-Servers address=43.164.138.85 timeout=1d
 add list=DoH-Servers address=43.166.165.248 timeout=1d
-add list=DoH-Servers address=43.169.15.124 timeout=1d
+add list=DoH-Servers address=43.169.12.124 timeout=1d
 add list=DoH-Servers address=43.174.246.33 timeout=1d
 add list=DoH-Servers address=43.174.247.33 timeout=1d
-add list=DoH-Servers address=44.194.130.225 timeout=1d
 add list=DoH-Servers address=44.206.90.74 timeout=1d
 add list=DoH-Servers address=44.208.83.180 timeout=1d
 add list=DoH-Servers address=44.232.93.239 timeout=1d
@@ -306,15 +302,12 @@ add list=DoH-Servers address=45.79.208.98 timeout=1d
 add list=DoH-Servers address=45.79.248.146 timeout=1d
 add list=DoH-Servers address=45.82.120.61 timeout=1d
 add list=DoH-Servers address=45.86.93.236 timeout=1d
-add list=DoH-Servers address=45.86.125.58 timeout=1d
-add list=DoH-Servers address=45.86.125.59 timeout=1d
 add list=DoH-Servers address=45.86.162.110 timeout=1d
 add list=DoH-Servers address=45.90.28.0 timeout=1d
 add list=DoH-Servers address=45.90.30.0 timeout=1d
 add list=DoH-Servers address=45.95.80.221 timeout=1d
 add list=DoH-Servers address=45.123.188.129 timeout=1d
 add list=DoH-Servers address=45.125.0.26 timeout=1d
-add list=DoH-Servers address=45.129.181.164 timeout=1d
 add list=DoH-Servers address=45.133.117.91 timeout=1d
 add list=DoH-Servers address=45.134.48.25 timeout=1d
 add list=DoH-Servers address=45.134.88.121 timeout=1d
@@ -332,7 +325,6 @@ add list=DoH-Servers address=45.154.109.53 timeout=1d
 add list=DoH-Servers address=45.155.37.165 timeout=1d
 add list=DoH-Servers address=45.249.91.150 timeout=1d
 add list=DoH-Servers address=46.4.94.249 timeout=1d
-add list=DoH-Servers address=46.4.112.109 timeout=1d
 add list=DoH-Servers address=46.38.231.33 timeout=1d
 add list=DoH-Servers address=46.38.234.60 timeout=1d
 add list=DoH-Servers address=46.101.110.57 timeout=1d
@@ -395,7 +387,6 @@ add list=DoH-Servers address=51.158.147.92 timeout=1d
 add list=DoH-Servers address=51.159.35.205 timeout=1d
 add list=DoH-Servers address=51.159.67.129 timeout=1d
 add list=DoH-Servers address=51.159.138.172 timeout=1d
-add list=DoH-Servers address=51.161.115.44 timeout=1d
 add list=DoH-Servers address=51.178.29.75 timeout=1d
 add list=DoH-Servers address=51.178.82.98 timeout=1d
 add list=DoH-Servers address=51.178.136.114 timeout=1d
@@ -404,7 +395,12 @@ add list=DoH-Servers address=52.0.110.246 timeout=1d
 add list=DoH-Servers address=52.29.2.17 timeout=1d
 add list=DoH-Servers address=52.44.95.120 timeout=1d
 add list=DoH-Servers address=52.63.91.105 timeout=1d
+add list=DoH-Servers address=52.70.240.214 timeout=1d
 add list=DoH-Servers address=52.80.248.44 timeout=1d
+add list=DoH-Servers address=52.84.158.2 timeout=1d
+add list=DoH-Servers address=52.84.158.7 timeout=1d
+add list=DoH-Servers address=52.84.158.86 timeout=1d
+add list=DoH-Servers address=52.84.158.118 timeout=1d
 add list=DoH-Servers address=52.154.75.179 timeout=1d
 add list=DoH-Servers address=52.199.8.149 timeout=1d
 add list=DoH-Servers address=52.246.182.50 timeout=1d
@@ -415,7 +411,9 @@ add list=DoH-Servers address=54.38.215.19 timeout=1d
 add list=DoH-Servers address=54.64.104.154 timeout=1d
 add list=DoH-Servers address=54.77.124.213 timeout=1d
 add list=DoH-Servers address=54.79.3.18 timeout=1d
+add list=DoH-Servers address=54.81.201.189 timeout=1d
 add list=DoH-Servers address=54.84.240.235 timeout=1d
+add list=DoH-Servers address=54.89.93.108 timeout=1d
 add list=DoH-Servers address=54.90.232.69 timeout=1d
 add list=DoH-Servers address=54.146.8.158 timeout=1d
 add list=DoH-Servers address=54.152.205.66 timeout=1d
@@ -452,8 +450,7 @@ add list=DoH-Servers address=65.20.73.163 timeout=1d
 add list=DoH-Servers address=65.20.80.92 timeout=1d
 add list=DoH-Servers address=65.21.252.201 timeout=1d
 add list=DoH-Servers address=65.21.253.73 timeout=1d
-add list=DoH-Servers address=66.33.60.67 timeout=1d
-add list=DoH-Servers address=66.33.60.129 timeout=1d
+add list=DoH-Servers address=66.33.60.34 timeout=1d
 add list=DoH-Servers address=66.55.159.186 timeout=1d
 add list=DoH-Servers address=66.63.177.126 timeout=1d
 add list=DoH-Servers address=66.92.214.119 timeout=1d
@@ -472,7 +469,6 @@ add list=DoH-Servers address=70.34.255.128 timeout=1d
 add list=DoH-Servers address=70.253.80.157 timeout=1d
 add list=DoH-Servers address=70.253.80.158 timeout=1d
 add list=DoH-Servers address=71.19.243.34 timeout=1d
-add list=DoH-Servers address=71.28.123.162 timeout=1d
 add list=DoH-Servers address=71.163.23.245 timeout=1d
 add list=DoH-Servers address=72.18.77.77 timeout=1d
 add list=DoH-Servers address=74.82.42.42 timeout=1d
@@ -480,8 +476,9 @@ add list=DoH-Servers address=74.208.208.172 timeout=1d
 add list=DoH-Servers address=75.119.137.239 timeout=1d
 add list=DoH-Servers address=76.76.2.11 timeout=1d
 add list=DoH-Servers address=76.76.2.22 timeout=1d
+add list=DoH-Servers address=76.76.21.61 timeout=1d
 add list=DoH-Servers address=77.24.198.209 timeout=1d
-add list=DoH-Servers address=77.37.76.189 timeout=1d
+add list=DoH-Servers address=77.37.76.173 timeout=1d
 add list=DoH-Servers address=77.68.29.63 timeout=1d
 add list=DoH-Servers address=77.68.50.239 timeout=1d
 add list=DoH-Servers address=77.68.88.220 timeout=1d
@@ -505,7 +502,6 @@ add list=DoH-Servers address=78.142.193.54 timeout=1d
 add list=DoH-Servers address=78.194.186.17 timeout=1d
 add list=DoH-Servers address=79.110.170.43 timeout=1d
 add list=DoH-Servers address=79.124.7.43 timeout=1d
-add list=DoH-Servers address=79.127.221.146 timeout=1d
 add list=DoH-Servers address=79.137.70.169 timeout=1d
 add list=DoH-Servers address=79.143.240.5 timeout=1d
 add list=DoH-Servers address=79.143.240.6 timeout=1d
@@ -543,6 +539,7 @@ add list=DoH-Servers address=82.66.195.182 timeout=1d
 add list=DoH-Servers address=82.66.247.174 timeout=1d
 add list=DoH-Servers address=82.67.221.217 timeout=1d
 add list=DoH-Servers address=82.115.4.186 timeout=1d
+add list=DoH-Servers address=82.115.60.4 timeout=1d
 add list=DoH-Servers address=82.149.226.45 timeout=1d
 add list=DoH-Servers address=82.152.8.101 timeout=1d
 add list=DoH-Servers address=82.156.200.92 timeout=1d
@@ -551,7 +548,6 @@ add list=DoH-Servers address=82.180.147.144 timeout=1d
 add list=DoH-Servers address=82.221.134.26 timeout=1d
 add list=DoH-Servers address=83.5.110.139 timeout=1d
 add list=DoH-Servers address=83.33.146.73 timeout=1d
-add list=DoH-Servers address=83.97.77.150 timeout=1d
 add list=DoH-Servers address=83.110.6.204 timeout=1d
 add list=DoH-Servers address=83.138.55.186 timeout=1d
 add list=DoH-Servers address=83.229.70.182 timeout=1d
@@ -560,7 +556,6 @@ add list=DoH-Servers address=84.16.252.138 timeout=1d
 add list=DoH-Servers address=84.33.12.158 timeout=1d
 add list=DoH-Servers address=84.104.237.102 timeout=1d
 add list=DoH-Servers address=84.183.57.251 timeout=1d
-add list=DoH-Servers address=84.191.62.136 timeout=1d
 add list=DoH-Servers address=85.195.238.28 timeout=1d
 add list=DoH-Servers address=85.195.238.67 timeout=1d
 add list=DoH-Servers address=85.214.236.96 timeout=1d
@@ -598,6 +593,7 @@ add list=DoH-Servers address=89.32.32.32 timeout=1d
 add list=DoH-Servers address=89.43.174.10 timeout=1d
 add list=DoH-Servers address=89.57.45.206 timeout=1d
 add list=DoH-Servers address=89.58.3.251 timeout=1d
+add list=DoH-Servers address=89.58.18.85 timeout=1d
 add list=DoH-Servers address=89.58.59.189 timeout=1d
 add list=DoH-Servers address=89.98.172.5 timeout=1d
 add list=DoH-Servers address=89.106.78.106 timeout=1d
@@ -640,6 +636,7 @@ add list=DoH-Servers address=93.66.239.145 timeout=1d
 add list=DoH-Servers address=93.95.115.21 timeout=1d
 add list=DoH-Servers address=93.183.106.222 timeout=1d
 add list=DoH-Servers address=93.190.126.69 timeout=1d
+add list=DoH-Servers address=93.231.27.237 timeout=1d
 add list=DoH-Servers address=94.16.111.86 timeout=1d
 add list=DoH-Servers address=94.16.116.146 timeout=1d
 add list=DoH-Servers address=94.16.117.107 timeout=1d
@@ -675,9 +672,9 @@ add list=DoH-Servers address=95.217.163.17 timeout=1d
 add list=DoH-Servers address=95.229.168.3 timeout=1d
 add list=DoH-Servers address=96.9.228.27 timeout=1d
 add list=DoH-Servers address=96.44.178.68 timeout=1d
-add list=DoH-Servers address=96.106.7.234 timeout=1d
+add list=DoH-Servers address=96.106.7.232 timeout=1d
 add list=DoH-Servers address=96.113.151.145 timeout=1d
-add list=DoH-Servers address=98.80.158.163 timeout=1d
+add list=DoH-Servers address=98.16.145.90 timeout=1d
 add list=DoH-Servers address=98.94.251.33 timeout=1d
 add list=DoH-Servers address=99.79.182.170 timeout=1d
 add list=DoH-Servers address=99.80.192.194 timeout=1d
@@ -728,7 +725,6 @@ add list=DoH-Servers address=103.145.85.248 timeout=1d
 add list=DoH-Servers address=103.149.28.129 timeout=1d
 add list=DoH-Servers address=103.150.116.100 timeout=1d
 add list=DoH-Servers address=103.150.191.84 timeout=1d
-add list=DoH-Servers address=103.151.140.139 timeout=1d
 add list=DoH-Servers address=103.152.197.115 timeout=1d
 add list=DoH-Servers address=103.155.191.184 timeout=1d
 add list=DoH-Servers address=103.155.191.224 timeout=1d
@@ -886,7 +882,6 @@ add list=DoH-Servers address=104.244.72.39 timeout=1d
 add list=DoH-Servers address=104.248.104.66 timeout=1d
 add list=DoH-Servers address=106.55.44.79 timeout=1d
 add list=DoH-Servers address=106.55.91.174 timeout=1d
-add list=DoH-Servers address=107.23.6.36 timeout=1d
 add list=DoH-Servers address=107.23.156.170 timeout=1d
 add list=DoH-Servers address=107.172.8.5 timeout=1d
 add list=DoH-Servers address=107.173.187.132 timeout=1d
@@ -1060,13 +1055,14 @@ add list=DoH-Servers address=147.78.178.171 timeout=1d
 add list=DoH-Servers address=147.78.178.172 timeout=1d
 add list=DoH-Servers address=147.78.178.173 timeout=1d
 add list=DoH-Servers address=147.78.178.174 timeout=1d
+add list=DoH-Servers address=147.79.120.76 timeout=1d
 add list=DoH-Servers address=147.162.22.1 timeout=1d
 add list=DoH-Servers address=147.189.136.104 timeout=1d
 add list=DoH-Servers address=147.189.136.183 timeout=1d
-add list=DoH-Servers address=148.135.128.178 timeout=1d
 add list=DoH-Servers address=149.28.70.208 timeout=1d
 add list=DoH-Servers address=149.28.101.119 timeout=1d
 add list=DoH-Servers address=149.28.111.191 timeout=1d
+add list=DoH-Servers address=149.28.121.105 timeout=1d
 add list=DoH-Servers address=149.28.144.189 timeout=1d
 add list=DoH-Servers address=149.88.64.107 timeout=1d
 add list=DoH-Servers address=149.112.112.9 timeout=1d
@@ -1113,6 +1109,7 @@ add list=DoH-Servers address=152.70.113.139 timeout=1d
 add list=DoH-Servers address=152.70.218.58 timeout=1d
 add list=DoH-Servers address=152.70.244.17 timeout=1d
 add list=DoH-Servers address=153.31.113.36 timeout=1d
+add list=DoH-Servers address=153.76.231.58 timeout=1d
 add list=DoH-Servers address=154.0.175.29 timeout=1d
 add list=DoH-Servers address=154.90.44.84 timeout=1d
 add list=DoH-Servers address=155.138.130.135 timeout=1d
@@ -1203,6 +1200,7 @@ add list=DoH-Servers address=167.99.150.134 timeout=1d
 add list=DoH-Servers address=167.179.78.123 timeout=1d
 add list=DoH-Servers address=167.179.109.118 timeout=1d
 add list=DoH-Servers address=167.235.31.95 timeout=1d
+add list=DoH-Servers address=167.235.50.40 timeout=1d
 add list=DoH-Servers address=167.235.236.107 timeout=1d
 add list=DoH-Servers address=167.253.158.187 timeout=1d
 add list=DoH-Servers address=168.75.105.49 timeout=1d
@@ -1369,13 +1367,12 @@ add list=DoH-Servers address=176.10.125.47 timeout=1d
 add list=DoH-Servers address=176.99.152.241 timeout=1d
 add list=DoH-Servers address=176.123.10.105 timeout=1d
 add list=DoH-Servers address=176.123.163.193 timeout=1d
-add list=DoH-Servers address=176.167.178.145 timeout=1d
+add list=DoH-Servers address=176.183.154.159 timeout=1d
 add list=DoH-Servers address=177.177.83.64 timeout=1d
 add list=DoH-Servers address=177.177.83.83 timeout=1d
 add list=DoH-Servers address=177.177.83.84 timeout=1d
 add list=DoH-Servers address=178.20.42.213 timeout=1d
 add list=DoH-Servers address=178.22.122.100 timeout=1d
-add list=DoH-Servers address=178.22.122.101 timeout=1d
 add list=DoH-Servers address=178.33.118.153 timeout=1d
 add list=DoH-Servers address=178.105.16.6 timeout=1d
 add list=DoH-Servers address=178.128.225.109 timeout=1d
@@ -1399,10 +1396,9 @@ add list=DoH-Servers address=178.209.51.242 timeout=1d
 add list=DoH-Servers address=178.248.239.174 timeout=1d
 add list=DoH-Servers address=182.8.212.222 timeout=1d
 add list=DoH-Servers address=183.171.200.162 timeout=1d
-add list=DoH-Servers address=184.193.145.191 timeout=1d
-add list=DoH-Servers address=184.193.211.36 timeout=1d
-add list=DoH-Servers address=184.196.63.101 timeout=1d
+add list=DoH-Servers address=184.195.192.99 timeout=1d
 add list=DoH-Servers address=184.196.193.22 timeout=1d
+add list=DoH-Servers address=184.196.215.248 timeout=1d
 add list=DoH-Servers address=185.16.60.194 timeout=1d
 add list=DoH-Servers address=185.37.252.146 timeout=1d
 add list=DoH-Servers address=185.37.252.147 timeout=1d
@@ -1414,6 +1410,7 @@ add list=DoH-Servers address=185.43.135.1 timeout=1d
 add list=DoH-Servers address=185.44.82.150 timeout=1d
 add list=DoH-Servers address=185.44.82.158 timeout=1d
 add list=DoH-Servers address=185.47.221.200 timeout=1d
+add list=DoH-Servers address=185.51.200.1 timeout=1d
 add list=DoH-Servers address=185.64.79.5 timeout=1d
 add list=DoH-Servers address=185.69.161.122 timeout=1d
 add list=DoH-Servers address=185.70.9.10 timeout=1d
@@ -1439,6 +1436,7 @@ add list=DoH-Servers address=185.134.196.52 timeout=1d
 add list=DoH-Servers address=185.134.196.54 timeout=1d
 add list=DoH-Servers address=185.134.196.55 timeout=1d
 add list=DoH-Servers address=185.150.99.255 timeout=1d
+add list=DoH-Servers address=185.150.189.166 timeout=1d
 add list=DoH-Servers address=185.156.205.20 timeout=1d
 add list=DoH-Servers address=185.165.44.164 timeout=1d
 add list=DoH-Servers address=185.181.61.24 timeout=1d
@@ -1449,10 +1447,6 @@ add list=DoH-Servers address=185.192.97.172 timeout=1d
 add list=DoH-Servers address=185.194.53.22 timeout=1d
 add list=DoH-Servers address=185.194.94.71 timeout=1d
 add list=DoH-Servers address=185.195.69.126 timeout=1d
-add list=DoH-Servers address=185.199.108.153 timeout=1d
-add list=DoH-Servers address=185.199.109.153 timeout=1d
-add list=DoH-Servers address=185.199.110.153 timeout=1d
-add list=DoH-Servers address=185.199.111.153 timeout=1d
 add list=DoH-Servers address=185.207.125.100 timeout=1d
 add list=DoH-Servers address=185.222.153.70 timeout=1d
 add list=DoH-Servers address=185.222.222.222 timeout=1d
@@ -1504,7 +1498,6 @@ add list=DoH-Servers address=192.248.190.14 timeout=1d
 add list=DoH-Servers address=193.7.200.123 timeout=1d
 add list=DoH-Servers address=193.17.47.1 timeout=1d
 add list=DoH-Servers address=193.17.92.42 timeout=1d
-add list=DoH-Servers address=193.24.209.167 timeout=1d
 add list=DoH-Servers address=193.30.122.186 timeout=1d
 add list=DoH-Servers address=193.70.85.11 timeout=1d
 add list=DoH-Servers address=193.112.16.45 timeout=1d
@@ -1616,7 +1609,6 @@ add list=DoH-Servers address=212.18.3.5 timeout=1d
 add list=DoH-Servers address=212.19.134.52 timeout=1d
 add list=DoH-Servers address=212.60.61.246 timeout=1d
 add list=DoH-Servers address=212.60.63.246 timeout=1d
-add list=DoH-Servers address=212.92.105.22 timeout=1d
 add list=DoH-Servers address=212.95.35.26 timeout=1d
 add list=DoH-Servers address=212.102.46.118 timeout=1d
 add list=DoH-Servers address=212.132.117.52 timeout=1d
@@ -1634,7 +1626,6 @@ add list=DoH-Servers address=213.196.191.96 timeout=1d
 add list=DoH-Servers address=213.202.211.221 timeout=1d
 add list=DoH-Servers address=213.226.127.98 timeout=1d
 add list=DoH-Servers address=213.227.173.235 timeout=1d
-add list=DoH-Servers address=213.239.221.173 timeout=1d
 add list=DoH-Servers address=216.73.159.26 timeout=1d
 add list=DoH-Servers address=216.108.234.48 timeout=1d
 add list=DoH-Servers address=216.120.201.105 timeout=1d
@@ -1644,8 +1635,8 @@ add list=DoH-Servers address=216.189.147.50 timeout=1d
 add list=DoH-Servers address=216.238.80.219 timeout=1d
 add list=DoH-Servers address=216.245.140.20 timeout=1d
 add list=DoH-Servers address=216.250.97.148 timeout=1d
-add list=DoH-Servers address=217.0.43.114 timeout=1d
-add list=DoH-Servers address=217.0.43.162 timeout=1d
+add list=DoH-Servers address=217.0.43.66 timeout=1d
+add list=DoH-Servers address=217.0.43.146 timeout=1d
 add list=DoH-Servers address=217.69.4.29 timeout=1d
 add list=DoH-Servers address=217.91.179.72 timeout=1d
 add list=DoH-Servers address=217.146.2.63 timeout=1d
